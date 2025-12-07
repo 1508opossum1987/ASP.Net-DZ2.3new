@@ -1,0 +1,9 @@
+﻿@page
+@model hw.Pages.RandomAlphabetModel
+@{
+    Random rand = new Random();
+    int x = rand.Next(97, 122);
+    char result = (char)x;
+}
+
+<h1>Случайная буква английского алфавита: @result</h1>

@@ -1,0 +1,23 @@
+﻿body {
+    font-size: 20px;
+    background-color: coral;
+}
+
+.HeaderCountryInfo {
+    font-style: initial;
+    color: violet;
+    border-style: double;
+    border-radius: 6px;
+    border-color: green;
+}
+
+.Country {
+    font-style: italic;
+    color: darkslateblue;
+}
+
+ul, li {
+    font-size: 15px;
+    padding: 2px 2px 2px 2px;
+    color: yellow;
+}
